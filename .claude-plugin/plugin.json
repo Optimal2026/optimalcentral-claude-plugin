@@ -1,0 +1,14 @@
+{
+  "name": "optimalcentral",
+  "displayName": "OptimalCentral",
+  "version": "1.0.0",
+  "description": "Run your Amazon business from Claude with OptimalCentral: a weekly account review, a reorder check, the listing fixes worth the most, wasted ad spend, open reimbursement claims and keyword rank moves.",
+  "author": {
+    "name": "Optimal Inc.",
+    "url": "https://www.optimalcentral.com"
+  },
+  "homepage": "https://www.optimalcentral.com/help/mcp",
+  "privacyPolicyUrl": "https://www.optimalcentral.com/privacy.html",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}
