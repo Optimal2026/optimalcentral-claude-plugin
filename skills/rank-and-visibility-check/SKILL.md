@@ -1,6 +1,6 @@
 ---
 name: rank-and-visibility-check
-description: Check organic keyword rank and search visibility for the seller's Amazon products in OptimalCentral. Use when the seller asks where a product ranks, whether rank moved, which keywords dropped off page one, which competitors show up above them, or whether AI shopping assistants recommend the product.
+description: Check organic keyword rank and search visibility for the seller's Amazon products in OptimalCentral. Use when the seller asks where a product ranks, if rank moved, or who shows up above it.
 ---
 
 # Rank and visibility check

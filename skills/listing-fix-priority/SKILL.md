@@ -1,6 +1,6 @@
 ---
 name: listing-fix-priority
-description: Rank which Amazon listing fixes to make first, from OptimalCentral listing audits. Use when the seller asks what is wrong with a listing, which listing to fix first, why a product doesn't convert, about titles, bullets, images or A+ content, or asks to audit an ASIN.
+description: Rank which Amazon listing fixes to make first, from OptimalCentral listing audits. Use when the seller asks what is wrong with a listing, which to fix first, or asks to audit an ASIN.
 ---
 
 # Listing fix priority

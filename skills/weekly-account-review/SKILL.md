@@ -1,6 +1,6 @@
 ---
 name: weekly-account-review
-description: Weekly review of an Amazon seller's account in OptimalCentral. Use when the seller asks how the business did this week, wants a Monday briefing, a weekly summary, "what needs my attention", or a status check across sales, ads, inventory and reimbursements.
+description: Weekly review of an Amazon seller's account in OptimalCentral. Use when the seller asks how the business did this week, for a Monday briefing, or what needs their attention.
 ---
 
 # Weekly account review

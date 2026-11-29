@@ -1,6 +1,6 @@
 ---
 name: reorder-check
-description: Check which Amazon FBA SKUs need reordering, using OptimalCentral inventory data. Use when the seller asks what to reorder, which products will stock out, how many days of stock are left, about stranded inventory, overstock, or inbound shipments that are late or short.
+description: Check which Amazon FBA SKUs need reordering, from OptimalCentral inventory data. Use when the seller asks what to reorder, days of stock left, stranded inventory or late inbound shipments.
 ---
 
 # Reorder check

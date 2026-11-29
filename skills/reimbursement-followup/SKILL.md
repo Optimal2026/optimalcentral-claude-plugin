@@ -1,6 +1,6 @@
 ---
 name: reimbursement-followup
-description: Show how much money Amazon owes the seller for lost, damaged or unreturned FBA units, from OptimalCentral. Use when the seller asks about FBA reimbursements, lost or damaged inventory, refunds that never came back, claim deadlines, or fee overcharges.
+description: Show how much Amazon owes the seller for lost, damaged or unreturned FBA units, from OptimalCentral. Use when the seller asks about FBA reimbursements, claim deadlines or fee overcharges.
 ---
 
 # Reimbursement follow-up
