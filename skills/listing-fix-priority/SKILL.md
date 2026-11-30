@@ -1,6 +1,6 @@
 ---
 name: listing-fix-priority
-description: Rank which Amazon listing fixes to make first, from OptimalCentral listing audits. Use when the seller asks what is wrong with a listing, which to fix first, or asks to audit an ASIN.
+description: Rank which Amazon listing fixes to make first, from OptimalCentral listing audits. Use when the seller asks what is wrong with a listing or which listing to fix first.
 ---
 
 # Listing fix priority
@@ -12,7 +12,7 @@ Tell the seller which listing to fix first, and the three fixes on it that matte
 1. `list_audits` with `limit: 20`. Read-only, call it without asking.
 2. Pick the listings with the lowest overall score. Call `get_audit` on up to 3 of them.
 
-If the seller names an ASIN that has no audit, offer to run one. `run_listing_audit` uses one ASIN from the seller's plan, so ask first: "Run a new audit on B0XXXXXXXX? It uses one ASIN from your plan." Only call it after the seller says yes. Then call `get_audit_job` every 20 to 30 seconds until the status is "ready" or "failed", and call `get_audit` with the returned `audit_id`. Pass on the quota numbers from the result.
+If the seller names an ASIN that has no audit, say so and point them to optimalcentral.com/ai-audit to run one. This connector only reads; it cannot start an audit.
 
 ## Write the answer
 

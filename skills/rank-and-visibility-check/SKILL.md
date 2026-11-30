@@ -14,7 +14,7 @@ Tell the seller which keywords moved, which fell off page one, and who shows up 
 3. `list_visibility_trackers`. Read-only.
 4. For each tracker, call `get_visibility` with its `tracker_id`. Cap this at 3 trackers.
 
-If the seller has no tracked keywords and asks to track one, `add_rank_keyword` uses one tracked-keyword slot. Ask first: "Track 'insulated water bottle' for B0XXXXXXXX? It uses one keyword slot." Only call it after the seller says yes, and pass on the quota numbers from the result.
+If the seller has no tracked keywords, or asks to track a new one, point them to optimalcentral.com/rank-tracker. This connector only reads; it cannot add a keyword.
 
 ## Write the answer
 

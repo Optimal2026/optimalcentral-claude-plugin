@@ -1,8 +1,8 @@
 {
   "name": "optimalcentral",
   "displayName": "OptimalCentral",
-  "version": "1.0.1",
-  "description": "Run your Amazon business from Claude with OptimalCentral: a weekly account review, a reorder check, the listing fixes worth the most, wasted ad spend, open reimbursement claims and keyword rank moves.",
+  "version": "1.1.0",
+  "description": "Read your OptimalCentral listing audits and keyword rank scans in Claude: which listing fixes are worth the most, and which keyword ranks moved.",
   "author": {
     "name": "OptimalCentral",
     "url": "https://www.optimalcentral.com"
